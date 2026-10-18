@@ -1,0 +1,63 @@
+{
+  "list": "biocbug",
+  "description": "",
+  "month": "2003-12",
+  "messages": [
+    {
+      "id": "msg-4ed31dd45b90",
+      "message_id": "<Pine.GSO.4.58.0312020911170.28461@capecod.bwh.harvard.edu>",
+      "from_name": "Vincent Carey 525-2265",
+      "from_email_hash": "a2452f5b8291c3819d7bf5f8363b8501a99d965cccb34679af430953cca3c633",
+      "date": "2003-12-02T15:15:11Z",
+      "subject": "[BiocBUG] second meeting, 12 dec 03, 1pm",
+      "subject_clean": "[BiocBUG] second meeting, 12 dec 03, 1pm",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "This is a reminder that our second meeting will be\nat 1 pm on friday 12 december.  Channing Laboratory,\n181 Longwood Ave, enter through Mass College of Pharmacy\non Palace Road.\n\nI will make a general announcement once to bioconductor\nonce our agenda is clear.  I believe we are going to have\n15 minute presentations on openDX, approaches at BI-Deaconess,\nand on parallelism or GUI-related activities at Pfizer.\nWe will probably have time for other presentations, and\nI will \"fill in\" if necessary.\n\nIt will be helpful if I can have brief abstracts or\ntitles from each of the presenters.\n\nWe probably should establish an administrative structure,\nwith a chairperson, secretary, and eventually a treasurer.\nThose with interest should contact me.\n\nThanks\n\n---\nVince Carey, PhD\nAss't Prof Med (Biostatistics)\nHarvard Medical School\nChanning Laboratory - ph 6175252265 fa 6177311541\nNew cell phone number: 6178524863\n181 Longwood Ave Boston MA 02115 USA\nstvjc@channing.harvard.edu",
+      "body_snippet": "This is a reminder that our second meeting will be\nat 1 pm on friday 12 december.  Channing Laboratory,\n181 Longwood Ave, enter through Mass College of Pharmacy\non Palace Road.\n\nI will make a general ",
+      "thread_id": "thread-4ed31dd45b90",
+      "thread_depth": 0,
+      "month": "2003-12"
+    },
+    {
+      "id": "msg-3de364394ffd",
+      "message_id": "<Pine.GSO.4.58.0312091025260.13487@capecod.bwh.harvard.edu>",
+      "from_name": "Vincent Carey 525-2265",
+      "from_email_hash": "a2452f5b8291c3819d7bf5f8363b8501a99d965cccb34679af430953cca3c633",
+      "date": "2003-12-09T16:27:22Z",
+      "subject": "[BioCBUG] Second user group meeting, 12 Dec 2003 1pm",
+      "subject_clean": "[BioCBUG] Second user group meeting, 12 Dec 2003 1pm",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Bioconductor Boston Users Group [BiocBUG]\nSecond meeting, 12 December 2003 1pm-3pm\n181 Longwood Avenue, Boston MA 02115, rm 536.\n\nPersons not already subscribed to the BiocBUG mailing\nlist must register with me to attend the meeting.\nJust e-mail me with the names of all\nattendees you are registering.\n\nThere will be three 20 minute talks with discussion\n(and a possible fourth talk).  This is not necessarily\nthe order in which the talks will be given:\n\n=============================\n\nPaul Grosu, Bauer Center, Harvard University\nOpenDX and R\n\nAn overview of OpenDX and a description of modularizing R for visual\nprogramming through OpenDX.\n\n----\n\nGreg Warnes, Pfizer\nTopics in GUI development and parallelization of Bioconductor\n\n[no abstract provided]\n\n----\n\nJack Pollard, 3rd Millenium\nArray Repository Data Analysis System\n\nWe will discuss our recent SBIR funded work with researchers at the Dept. of\nDefense to deploy a microarray informatics system for the Biomedical Technology\nArea program in Infectious Disease of Military Importance.\n\n===============\nTo access the Channing Lab, you must use Palace Road (parallel\nto Huntington Ave, just past the Mass College of Art).  Enter\nthe Mass College of Pharmacy, proceed through the atrium to the\noutside, then re enter to the right in the Iorio research building.\nCall the receptionist for admittance to the fifth floor, proceed\nto 536.\n\n\n---\nVince Carey, PhD\nAss't Prof Med (Biostatistics)\nHarvard Medical School\nChanning Laboratory - ph 6175252265 fa 6177311541\nNew cell phone number: 6178524863\n181 Longwood Ave Boston MA 02115 USA\nstvjc@channing.harvard.edu",
+      "body_snippet": "Bioconductor Boston Users Group [BiocBUG]\nSecond meeting, 12 December 2003 1pm-3pm\n181 Longwood Avenue, Boston MA 02115, rm 536.\n\nPersons not already subscribed to the BiocBUG mailing\nlist must regist",
+      "thread_id": "thread-3de364394ffd",
+      "thread_depth": 0,
+      "month": "2003-12"
+    }
+  ],
+  "threads": [
+    {
+      "id": "thread-4ed31dd45b90",
+      "subject": "[BiocBUG] second meeting, 12 dec 03, 1pm",
+      "message_count": 1,
+      "participants": [
+        "Vincent Carey 525-2265"
+      ],
+      "started": "2003-12-02T15:15:11Z",
+      "last_reply": "2003-12-02T15:15:11Z",
+      "root_message_id": "msg-4ed31dd45b90"
+    },
+    {
+      "id": "thread-3de364394ffd",
+      "subject": "[BioCBUG] Second user group meeting, 12 Dec 2003 1pm",
+      "message_count": 1,
+      "participants": [
+        "Vincent Carey 525-2265"
+      ],
+      "started": "2003-12-09T16:27:22Z",
+      "last_reply": "2003-12-09T16:27:22Z",
+      "root_message_id": "msg-3de364394ffd"
+    }
+  ]
+}

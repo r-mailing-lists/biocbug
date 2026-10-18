@@ -1,0 +1,36 @@
+{
+  "list": "biocbug",
+  "description": "",
+  "month": "2004-01",
+  "messages": [
+    {
+      "id": "msg-8bcd44c47e11",
+      "message_id": "<Pine.GSO.4.58.0401061035130.19777@capecod.bwh.harvard.edu>",
+      "from_name": "Vincent Carey 525-2265",
+      "from_email_hash": "a2452f5b8291c3819d7bf5f8363b8501a99d965cccb34679af430953cca3c633",
+      "date": "2004-01-06T16:36:06Z",
+      "subject": "[BiocBUG] no january meeting",
+      "subject_clean": "[BiocBUG] no january meeting",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "although we tentatively had a jan meeting scheduled, i feel we\nwill be better served by a quarterly meeting where real\ndevelopments can be reviewed in depth.  if folks have specific\ninterests in meeting more regularly or perhaps informally,\nplease post to the list.  otherwise i will try to set up\nan agenda for a meeting in march, and will post to the list\n(and to bioconductor) with tentative dates.\n\nthanks\n\n---\nVince Carey, PhD\nAss't Prof Med (Biostatistics)\nHarvard Medical School\nChanning Laboratory - ph 6175252265 fa 6177311541\nNew cell phone number: 6178524863\n181 Longwood Ave Boston MA 02115 USA\nstvjc@channing.harvard.edu",
+      "body_snippet": "although we tentatively had a jan meeting scheduled, i feel we\nwill be better served by a quarterly meeting where real\ndevelopments can be reviewed in depth.  if folks have specific\ninterests in meeti",
+      "thread_id": "thread-8bcd44c47e11",
+      "thread_depth": 0,
+      "month": "2004-01"
+    }
+  ],
+  "threads": [
+    {
+      "id": "thread-8bcd44c47e11",
+      "subject": "[BiocBUG] no january meeting",
+      "message_count": 1,
+      "participants": [
+        "Vincent Carey 525-2265"
+      ],
+      "started": "2004-01-06T16:36:06Z",
+      "last_reply": "2004-01-06T16:36:06Z",
+      "root_message_id": "msg-8bcd44c47e11"
+    }
+  ]
+}

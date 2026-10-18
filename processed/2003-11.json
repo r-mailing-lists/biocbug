@@ -1,0 +1,36 @@
+{
+  "list": "biocbug",
+  "description": "",
+  "month": "2003-11",
+  "messages": [
+    {
+      "id": "msg-d8ef6f8dd48a",
+      "message_id": "<Pine.GSO.4.58.0311201041090.21023@capecod.bwh.harvard.edu>",
+      "from_name": "Vincent Carey 525-2265",
+      "from_email_hash": "a2452f5b8291c3819d7bf5f8363b8501a99d965cccb34679af430953cca3c633",
+      "date": "2003-11-20T17:04:35Z",
+      "subject": "[BiocBUG] mailing list trouble",
+      "subject_clean": "[BiocBUG] mailing list trouble",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "There are issues with the mailman processor.  People\nseem to have been subscribed, but the database with\nyour autogeneratd passwords does not seem to be\navailable.\n\nI am trying to work with Martin to get this straightened\nout.  I may need to resubscribe the group.  Sorry\nfor the inconvenience.\n\n---\nVince Carey, PhD\nAss't Prof Med (Biostatistics)\nHarvard Medical School\nChanning Laboratory - ph 6175252265 fa 6177311541\nNew cell phone number: 6178524863\n181 Longwood Ave Boston MA 02115 USA\nstvjc@channing.harvard.edu",
+      "body_snippet": "There are issues with the mailman processor.  People\nseem to have been subscribed, but the database with\nyour autogeneratd passwords does not seem to be\navailable.\n\nI am trying to work with Martin to ",
+      "thread_id": "thread-d8ef6f8dd48a",
+      "thread_depth": 0,
+      "month": "2003-11"
+    }
+  ],
+  "threads": [
+    {
+      "id": "thread-d8ef6f8dd48a",
+      "subject": "[BiocBUG] mailing list trouble",
+      "message_count": 1,
+      "participants": [
+        "Vincent Carey 525-2265"
+      ],
+      "started": "2003-11-20T17:04:35Z",
+      "last_reply": "2003-11-20T17:04:35Z",
+      "root_message_id": "msg-d8ef6f8dd48a"
+    }
+  ]
+}
